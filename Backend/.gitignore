@@ -1,0 +1,4 @@
+# ⚠️ NUNCA suba este arquivo nem o Key.env para o GitHub/repositório público
+node_modules/
+Key.env
+.env
